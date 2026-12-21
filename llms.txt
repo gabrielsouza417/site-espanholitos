@@ -1,0 +1,61 @@
+# Espanholitos Sorveteria
+
+> Sorveteria em Votuporanga (SP), no Jardim Eulália: 12 taças montadas na hora, 50 sabores de sorvete de massa, milk-shake, frapê, picolés e potes para levar. Salão climatizado com espaço kids, espaço pet e jogos de tabuleiro.
+
+## Contato e localização
+- Endereço: Av. Sebastião Vaz de Oliveira, 234, Jardim Eulália, Votuporanga/SP, CEP 15503-452 (em frente ao restaurante Cedro)
+- Coordenadas: -20.4107469, -49.9613652
+- Mapa: https://maps.app.goo.gl/2fUfH5snmWq4JasW8
+- WhatsApp e telefone: (17) 99617-4600
+- Instagram: https://www.instagram.com/espanholitossorveteria/
+- Pedidos online (iFood): https://www.ifood.com.br/delivery/votuporanga-sp/espanholitos--acai-e-sorvetes-jardim-eulalia/cd83f29d-6598-4410-874a-911026d962bc
+
+## Horário
+- Domingo a quinta: 11h às 22h
+- Sexta e sábado: 11h às 23h
+
+## Cardápio (preços do cardápio digital da casa, dezembro de 2026)
+### Taças
+- Kit Kat: R$ 38,90
+- Duo: R$ 38,90
+- Colegial: R$ 32,90
+- Ferrero: R$ 38,90
+- Brownie: R$ 39,90
+- Petit Gâteau: R$ 39,90
+- Brownie na taça: R$ 39,90
+- Banoffe: R$ 38,90
+- Banana Split: R$ 38,90
+- Merengue: R$ 37,90
+- Afogatto: R$ 32,90
+- Ouro Branco: R$ 38,90
+### Cestinhas e especiais
+- Petit Gâteau na cestinha: R$ 29,90
+- Cestinha Gourmet: R$ 29,90
+- Morenona: R$ 18,00
+- Chocoshow: R$ 38,90
+### Milk-shake e frapê
+- Milk-shake pequeno: R$ 18,00
+- Milk-shake médio: R$ 20,00
+- Milk-shake grande: R$ 22,00
+- Frapê pequeno: R$ 18,00
+- Frapê médio: R$ 20,00
+- Frapê grande: R$ 22,00
+### Picolés
+- Picolé de fruta: R$ 1,50
+- Picolé de leite: R$ 2,00
+- Picolé zero: R$ 2,50
+- Picolé gourmet: R$ 5,00
+- Skimo: R$ 4,00
+- Moreninhas: R$ 10,00
+### Potes pra levar
+- Pote 240 ml: R$ 10,00
+- Pote 240 ml zero: R$ 15,00
+- Pote 1 L: R$ 20,90
+- Pote 1,5 L: R$ 37,90
+- Pote 5 L: R$ 95,00
+- Pote 10 L: R$ 186,90
+### Sabores
+- Abacaxi ao Vinho, Açaí, Amarula com Ninho, Abóbora com Coco, Ameixa, Banoffe, Cappuccino, Caraxi, Charge, Chocolate Belga, Chocomenta, Chokito, Cocada, Coco Queimado, Creme, Creme de Leite, Danone, Diamante, Dois Amores, Ferrero, Flocos, Floresta Negra, Iogurte com Amarena, Iogurte com Amora, Iogurte com Maracujá, Iogurte Grego, Iogurte Suíço, Kinderovo, Lacto, Laranja e Pêssego, Leite com Café, Leite Ninho, Limão Fresco, Maracujá Trufa, Milho Verde, Morango, Morango Trufado, Negresco, Ninho com Morango, Ninho Dubai, Ninho Maltine, Ninho Trufado, Nozes, Nutella, Pavê, Pistache, Prestígio, Sensação, Torta de Limão, Unicórnio
+
+## Site
+- https://site-espanholitos.netlify.app/
