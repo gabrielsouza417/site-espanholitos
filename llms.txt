@@ -58,4 +58,4 @@
 - Abacaxi ao Vinho, Açaí, Amarula com Ninho, Abóbora com Coco, Ameixa, Banoffe, Cappuccino, Caraxi, Charge, Chocolate Belga, Chocomenta, Chokito, Cocada, Coco Queimado, Creme, Creme de Leite, Danone, Diamante, Dois Amores, Ferrero, Flocos, Floresta Negra, Iogurte com Amarena, Iogurte com Amora, Iogurte com Maracujá, Iogurte Grego, Iogurte Suíço, Kinderovo, Lacto, Laranja e Pêssego, Leite com Café, Leite Ninho, Limão Fresco, Maracujá Trufa, Milho Verde, Morango, Morango Trufado, Negresco, Ninho com Morango, Ninho Dubai, Ninho Maltine, Ninho Trufado, Nozes, Nutella, Pavê, Pistache, Prestígio, Sensação, Torta de Limão, Unicórnio
 
 ## Site
-- https://site-espanholitos.netlify.app/
+- https://espanholitos.netlify.app/
